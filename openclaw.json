@@ -1,0 +1,677 @@
+{
+  "meta": {
+    "lastTouchedVersion": "2026.3.28",
+    "lastTouchedAt": "2026-04-08T05:34:53.170Z"
+  },
+  "wizard": {
+    "lastRunAt": "2026-04-07T02:54:13.393Z",
+    "lastRunVersion": "2026.3.28",
+    "lastRunCommand": "doctor",
+    "lastRunMode": "local"
+  },
+  "update": {
+    "checkOnStart": false
+  },
+  "browser": {
+    "enabled": false,
+    "executablePath": "/usr/bin/google-chrome",
+    "headless": true,
+    "defaultProfile": "openclaw"
+  },
+  "secrets": {
+    "providers": {
+      "lark-secrets": {
+        "source": "file",
+        "path": "~/.openclaw/credentials/lark.secrets.json"
+      }
+    }
+  },
+  "auth": {
+    "profiles": {
+      "volcengine:default": {
+        "provider": "volcengine",
+        "mode": "api_key"
+      },
+      "minimax:cn": {
+        "provider": "minimax",
+        "mode": "api_key"
+      }
+    }
+  },
+  "models": {
+    "mode": "merge",
+    "providers": {
+      "dashscope": {
+        "baseUrl": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+        "apiKey": "$DASHSCOPE_API_KEY",
+        "api": "openai-completions",
+        "models": [
+          {
+            "id": "qwen3-max-2026-01-23",
+            "name": "Qwen3-Max-2026-01-23",
+            "api": "openai-completions",
+            "reasoning": false,
+            "input": [
+              "text"
+            ],
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0
+            },
+            "contextWindow": 262144,
+            "maxTokens": 65536
+          },
+          {
+            "id": "qwen3.5-plus",
+            "name": "Qwen3.5-Plus",
+            "api": "openai-completions",
+            "reasoning": false,
+            "input": [
+              "text",
+              "image"
+            ],
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0
+            },
+            "contextWindow": 1000000,
+            "maxTokens": 65536
+          }
+        ]
+      },
+      "dashscope-us": {
+        "baseUrl": "https://dashscope-us.aliyuncs.com/compatible-mode/v1",
+        "apiKey": "$api-key",
+        "api": "openai-completions",
+        "models": [
+          {
+            "id": "qwen3-max-2025-09-23",
+            "name": "qwen3-max-2025-09-23",
+            "api": "openai-completions",
+            "reasoning": false,
+            "input": [
+              "text"
+            ],
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0
+            },
+            "contextWindow": 32768,
+            "maxTokens": 8192
+          },
+          {
+            "id": "qwen3-vl-plus",
+            "name": "qwen3-vl-plus",
+            "api": "openai-completions",
+            "reasoning": false,
+            "input": [
+              "text",
+              "image"
+            ],
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0
+            },
+            "contextWindow": 32768,
+            "maxTokens": 8192
+          }
+        ]
+      },
+      "dashscope-intl": {
+        "baseUrl": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+        "apiKey": "$DASHSCOPE_INTL_KEY",
+        "api": "openai-completions",
+        "models": [
+          {
+            "id": "qwen3.5-plus",
+            "name": "Qwen3.5-Plus",
+            "api": "openai-completions",
+            "reasoning": false,
+            "input": [
+              "text",
+              "image"
+            ],
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0
+            },
+            "contextWindow": 1000000,
+            "maxTokens": 65536
+          }
+        ]
+      },
+      "minimax": {
+        "baseUrl": "https://api.minimaxi.com/anthropic",
+        "apiKey": "$MINIMAX_API_KEY",
+        "api": "anthropic-messages",
+        "authHeader": true,
+        "models": [
+          {
+            "id": "M2.7",
+            "name": "MiniMax M2.7",
+            "api": "anthropic-messages",
+            "reasoning": false,
+            "input": [
+              "text"
+            ],
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0
+            },
+            "contextWindow": 262144,
+            "maxTokens": 120000
+          },
+          {
+            "id": "MiniMax-M2.5",
+            "name": "MiniMax M2.5",
+            "api": "anthropic-messages",
+            "reasoning": true,
+            "input": [
+              "text"
+            ],
+            "cost": {
+              "input": 0.3,
+              "output": 1.2,
+              "cacheRead": 0.03,
+              "cacheWrite": 0.12
+            },
+            "contextWindow": 200000,
+            "maxTokens": 8192
+          }
+        ]
+      }
+    }
+  },
+  "agents": {
+    "defaults": {
+      "model": {
+        "primary": "minimax/minimax-m2.7",
+        "fallbacks": [
+          "minimax/minimax-m2.7",
+          "volcengine/doubao-seed-code-preview-251028",
+          "minimax/MiniMax-M2.5"
+        ]
+      },
+      "imageModel": {
+        "primary": "volcengine/doubao-seed-code-preview-251028"
+      },
+      "models": {
+        "minimax/minimax-m2.7": {
+          "alias": "minimax-m2.7"
+        },
+        "volcengine-plan/ark-code-latest": {},
+        "volcengine/doubao-seed-code-preview-251028": {},
+        "minimax/MiniMax-M2.5": {
+          "alias": "Minimax"
+        }
+      },
+      "workspace": "/home/admin/.openclaw/workspace",
+      "memorySearch": {
+        "enabled": false
+      },
+      "compaction": {
+        "mode": "safeguard",
+        "memoryFlush": {
+          "enabled": false,
+          "softThresholdTokens": 40000
+        }
+      },
+      "maxConcurrent": 4,
+      "subagents": {
+        "maxConcurrent": 8
+      },
+      "sandbox": {
+        "mode": "off"
+      }
+    },
+    "list": [
+      {
+        "id": "main",
+        "tools": {
+          "alsoAllow": [
+            "feishu_bitable_app",
+            "feishu_bitable_app_table",
+            "feishu_bitable_app_table_field",
+            "feishu_bitable_app_table_record",
+            "feishu_bitable_app_table_view",
+            "feishu_calendar_calendar",
+            "feishu_calendar_event",
+            "feishu_calendar_event_attendee",
+            "feishu_calendar_freebusy",
+            "feishu_chat",
+            "feishu_chat_members",
+            "feishu_create_doc",
+            "feishu_doc_comments",
+            "feishu_doc_media",
+            "feishu_drive_file",
+            "feishu_fetch_doc",
+            "feishu_get_user",
+            "feishu_im_bot_image",
+            "feishu_im_user_fetch_resource",
+            "feishu_im_user_get_messages",
+            "feishu_im_user_get_thread_messages",
+            "feishu_im_user_message",
+            "feishu_im_user_search_messages",
+            "feishu_oauth",
+            "feishu_oauth_batch_auth",
+            "feishu_search_doc_wiki",
+            "feishu_search_user",
+            "feishu_sheet",
+            "feishu_task_comment",
+            "feishu_task_subtask",
+            "feishu_task_task",
+            "feishu_task_tasklist",
+            "feishu_update_doc",
+            "feishu_wiki_space",
+            "feishu_wiki_space_node"
+          ]
+        }
+      },
+      {
+        "id": "xiaozhi",
+        "name": "xiaozhi",
+        "workspace": "/home/admin/.openclaw-agents/xiaozhi",
+        "agentDir": "/home/admin/.openclaw/agents/xiaozhi/agent",
+        "model": "minimax/minimax-m2.5",
+        "tools": {
+          "profile": "full",
+          "alsoAllow": [
+            "feishu_bitable_app",
+            "feishu_bitable_app_table",
+            "feishu_bitable_app_table_field",
+            "feishu_bitable_app_table_record",
+            "feishu_bitable_app_table_view",
+            "feishu_calendar_calendar",
+            "feishu_calendar_event",
+            "feishu_calendar_event_attendee",
+            "feishu_calendar_freebusy",
+            "feishu_chat",
+            "feishu_chat_members",
+            "feishu_create_doc",
+            "feishu_doc_comments",
+            "feishu_doc_media",
+            "feishu_drive_file",
+            "feishu_fetch_doc",
+            "feishu_get_user",
+            "feishu_im_bot_image",
+            "feishu_im_user_fetch_resource",
+            "feishu_im_user_get_messages",
+            "feishu_im_user_get_thread_messages",
+            "feishu_im_user_message",
+            "feishu_im_user_search_messages",
+            "feishu_oauth",
+            "feishu_oauth_batch_auth",
+            "feishu_search_doc_wiki",
+            "feishu_search_user",
+            "feishu_sheet",
+            "feishu_task_comment",
+            "feishu_task_subtask",
+            "feishu_task_task",
+            "feishu_task_tasklist",
+            "feishu_update_doc",
+            "feishu_wiki_space",
+            "feishu_wiki_space_node"
+          ],
+          "elevated": {},
+          "fs": {
+            "workspaceOnly": false
+          }
+        }
+      },
+      {
+        "id": "lizhi",
+        "workspace": "/home/admin/.openclaw-agents/lizhi",
+        "tools": {
+          "profile": "minimal",
+          "alsoAllow": [
+            "pdf",
+            "feishu_sheet",
+            "unzip",
+            "zip"
+          ],
+          "fs": {
+            "workspaceOnly": true
+          }
+        }
+      }
+    ]
+  },
+  "tools": {
+    "profile": "full",
+    "fs": {
+      "workspaceOnly": true
+    }
+  },
+  "bindings": [
+    {
+      "agentId": "main",
+      "match": {
+        "channel": "feishu",
+        "accountId": "main"
+      }
+    },
+    {
+      "agentId": "lizhi",
+      "match": {
+        "channel": "feishu",
+        "accountId": "lizhi"
+      }
+    },
+    {
+      "agentId": "xiaozhi",
+      "match": {
+        "channel": "feishu",
+        "accountId": "xiaozhi"
+      }
+    },
+    {
+      "agentId": "xiaozhi",
+      "match": {
+        "channel": "dingtalk"
+      }
+    },
+    {
+      "agentId": "xiaozhi",
+      "match": {
+        "channel": "telegram",
+        "accountId": "xiaozhi"
+      }
+    }
+  ],
+  "messages": {
+    "ackReactionScope": "all"
+  },
+  "commands": {
+    "native": true,
+    "nativeSkills": false,
+    "restart": true,
+    "ownerDisplay": "raw"
+  },
+  "session": {
+    "dmScope": "per-channel-peer"
+  },
+  "cron": {
+    "enabled": true
+  },
+  "hooks": {
+    "internal": {
+      "enabled": true,
+      "entries": {
+        "boot-md": {
+          "enabled": false
+        },
+        "command-logger": {
+          "enabled": false
+        },
+        "session-memory": {
+          "enabled": true
+        }
+      }
+    }
+  },
+  "channels": {
+    "telegram": {
+      "enabled": true,
+      "dmPolicy": "pairing",
+      "groups": {
+        "-1003358486981": {
+          "enabled": true
+        }
+      },
+      "allowFrom": [
+        "*"
+      ],
+      "groupPolicy": "allowlist",
+      "streaming": "partial",
+      "accounts": {
+        "default": {
+          "dmPolicy": "pairing",
+          "botToken": "8688056801:AAFeIG2nBpGWWJnIhXEnT_lCHbXK6UykoCI",
+          "groupPolicy": "allowlist",
+          "streaming": "partial"
+        },
+        "xiaozhi": {
+          "dmPolicy": "pairing",
+          "botToken": "8363544678:AAFHEFp0iJ3tK67hS7uGZe4B0KmMT_gI4xA",
+          "groupPolicy": "allowlist",
+          "streaming": "partial"
+        }
+      }
+    },
+    "feishu": {
+      "enabled": true,
+      "domain": "feishu",
+      "connectionMode": "websocket",
+      "webhookPath": "/feishu/events",
+      "dmPolicy": "allowlist",
+      "groupPolicy": "allowlist",
+      "reactionNotifications": "own",
+      "typingIndicator": true,
+      "resolveSenderNames": true,
+      "accounts": {
+        "main": {
+          "appId": "cli_a93fd2b13df89cb5",
+          "appSecret": "P3IdWO2l0ss7PEqboid8kmYaOkaLQW08",
+          "botName": "\u76d6\u76d6\u74dc",
+          "dmPolicy": "allowlist",
+          "allowFrom": [
+            "ou_08a459a0135c43a1ea7d0f4a2d167b2f"
+          ]
+        },
+        "lizhi": {
+          "appId": "cli_a95ecbfe733adbc6",
+          "appSecret": "C5fWsiBIUXfzgxmFRcDjtcV7vRYCohVj",
+          "botName": "\u8354\u679d",
+          "dmPolicy": "allowlist",
+          "allowFrom": [
+            "ou_a956fe3c3dcdb6bdce25b468130eb2a2"
+          ]
+        },
+        "default": {
+          "dmPolicy": "pairing"
+        },
+        "xiaozhi": {
+          "appId": "cli_a95f070addbbdbd1",
+          "appSecret": "eQXLJYMXdUf9J0PSXhbkOgoAnEUBEbxw",
+          "botName": "\u5c0f\u667a",
+          "dmPolicy": "allowlist",
+          "allowFrom": [
+            "ou_c30a22a67cee6a708d539b78aec75480"
+          ]
+        }
+      },
+      "allowFrom": [
+        "ou_08a459a0135c43a1ea7d0f4a2d167b2f",
+        "ou_a956fe3c3dcdb6bdce25b468130eb2a2"
+      ],
+      "streaming": true,
+      "footer": {
+        "elapsed": true
+      },
+      "threadSession": true,
+      "requireMention": true
+    },
+    "dingtalk": {
+      "enabled": false,
+      "clientId": "dingsk1kcjzfjz2na5a8",
+      "clientSecret": "QiQ2I38S3xCh2U4yxDvBS8aRn4hMERAtehrUy7UjYsTkTzpkQtyy7cn3fJggV6vo",
+      "dmPolicy": "open",
+      "groupPolicy": "allowlist",
+      "allowFrom": [
+        "*"
+      ]
+    }
+  },
+  "gateway": {
+    "port": 18789,
+    "mode": "local",
+    "bind": "lan",
+    "controlUi": {
+      "basePath": "",
+      "allowedOrigins": [
+        "http://172.18.7.132:18789",
+        "http://10.255.0.1",
+        "https://zhuoyusmart.top",
+        "http://10.255.0.1:18789",
+        "http://47.250.59.136:16989",
+        "http://172.18.7.132",
+        "http://zhuoyusmart.top"
+      ],
+      "allowInsecureAuth": true,
+      "dangerouslyDisableDeviceAuth": true
+    },
+    "auth": {
+      "mode": "token",
+      "token": "bf09303c097f6392377683baf2f894f8"
+    },
+    "trustedProxies": [
+      "127.0.0.1",
+      "::1"
+    ],
+    "tailscale": {
+      "mode": "off",
+      "resetOnExit": false
+    },
+    "reload": {
+      "mode": "restart"
+    },
+    "http": {
+      "endpoints": {
+        "chatCompletions": {
+          "enabled": false
+        },
+        "responses": {
+          "enabled": false
+        }
+      }
+    },
+    "nodes": {
+      "denyCommands": [
+        "camera.snap",
+        "camera.clip",
+        "screen.record",
+        "contacts.add",
+        "calendar.add",
+        "reminders.add",
+        "sms.send"
+      ]
+    }
+  },
+  "plugins": {
+    "enabled": true,
+    "allow": [
+      "dingtalk",
+      "qqbot",
+      "dashscope-cfg",
+      "wecom",
+      "telegram",
+      "openclaw-lark"
+    ],
+    "entries": {
+      "dashscope-cfg": {
+        "enabled": false
+      },
+      "wecom": {
+        "enabled": true,
+        "config": {
+          "mode": "ws"
+        }
+      },
+      "dingtalk": {
+        "enabled": false
+      },
+      "qqbot": {
+        "enabled": false
+      },
+      "feishu": {
+        "enabled": false
+      },
+      "telegram": {
+        "enabled": true,
+        "config": {}
+      },
+      "memory-core": {
+        "enabled": true,
+        "config": {}
+      },
+      "openclaw-lark": {
+        "enabled": true,
+        "config": {}
+      }
+    },
+    "installs": {
+      "dashscope-cfg": {
+        "source": "path",
+        "sourcePath": "/opt/openclaw/extensions/dashscope-cfg",
+        "installPath": "/home/admin/.openclaw/extensions/dashscope-cfg",
+        "version": "2026.2.25",
+        "installedAt": "2026-03-05T03:36:01.180Z"
+      },
+      "wecom": {
+        "source": "npm",
+        "spec": "@openclaw-china/wecom",
+        "installPath": "/home/admin/.openclaw/extensions/wecom",
+        "version": "2026.3.16",
+        "resolvedName": "@openclaw-china/wecom",
+        "resolvedVersion": "2026.3.16",
+        "resolvedSpec": "@openclaw-china/wecom@2026.3.16",
+        "integrity": "sha512-awJZwNjaSkA+R6SrSpQ3W57lj8sV2NZEWOm1EbEdq75b913ARLsHSDTjD45+tA5uk+yOWin/CheoZmM+XdfrHQ==",
+        "shasum": "f3715bfdd49691aa692ffa4a1b660cd4ba9da4be",
+        "resolvedAt": "2026-03-17T08:43:23.887Z",
+        "installedAt": "2026-03-17T08:44:05.719Z"
+      },
+      "dingtalk": {
+        "source": "npm",
+        "spec": "@soimy/dingtalk",
+        "installPath": "/home/admin/.openclaw/extensions/dingtalk",
+        "version": "3.3.0",
+        "resolvedName": "@soimy/dingtalk",
+        "resolvedVersion": "3.3.0",
+        "resolvedSpec": "@soimy/dingtalk@3.3.0",
+        "integrity": "sha512-2MkBwfU06s/j2ImGoAilunWbvmNk5zKnsc3yItBD+oPxC2fK4IfqhZvzDDvXyBts89MXs2puKB9LDGRzDa1O/Q==",
+        "shasum": "f6881d3f54ae33dd0f9aa30c8fb70a3e3541616e",
+        "resolvedAt": "2026-03-17T08:44:07.331Z",
+        "installedAt": "2026-03-17T08:45:29.371Z"
+      },
+      "qqbot": {
+        "source": "path",
+        "sourcePath": "/home/admin/qqbot",
+        "installPath": "/home/admin/.openclaw/extensions/qqbot",
+        "version": "1.5.1",
+        "installedAt": "2026-03-05T07:23:31.488Z"
+      },
+      "feishu": {
+        "source": "npm",
+        "spec": "@openclaw/feishu",
+        "installPath": "/home/admin/.openclaw/extensions/feishu",
+        "version": "2026.3.13",
+        "resolvedName": "@openclaw/feishu",
+        "resolvedVersion": "2026.3.13",
+        "resolvedSpec": "@openclaw/feishu@2026.3.13",
+        "integrity": "sha512-D5vPkgGZ9lfCQnDFlGrQN6NCSUYRgYW9k7amW3qlm9zBI4Sp+alRZVqLZ4yZ2eCXHjw9RVp/L75wjJ7NBQyfEw==",
+        "shasum": "39128ff918f8d3387331818cbe3f8b24a82e4c0d",
+        "resolvedAt": "2026-03-17T08:45:31.364Z",
+        "installedAt": "2026-03-17T08:45:35.981Z"
+      },
+      "openclaw-lark": {
+        "source": "archive",
+        "sourcePath": "/tmp/openclaw-lark-sCuBmx/larksuite-openclaw-lark-2026.4.1.tgz",
+        "installPath": "/home/admin/.openclaw/extensions/openclaw-lark",
+        "version": "2026.4.1",
+        "installedAt": "2026-04-07T03:18:45.511Z"
+      }
+    }
+  }
+}

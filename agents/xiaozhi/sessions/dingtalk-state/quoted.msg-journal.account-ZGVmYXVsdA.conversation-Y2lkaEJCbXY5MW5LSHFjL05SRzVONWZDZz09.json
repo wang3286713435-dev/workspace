@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "updatedAt": 1773739534278,
+  "records": [
+    {
+      "msgId": "msgc3NIumEpY4X2SYV0h3r3Uw==",
+      "messageType": "text",
+      "text": "介绍一下公司",
+      "createdAt": 1773738463454
+    },
+    {
+      "msgId": "msg55+YSYV6x0Y4kPrj/VnRvQ==",
+      "messageType": "text",
+      "text": "介绍一下公司的业务方向",
+      "createdAt": 1773738568195
+    },
+    {
+      "msgId": "msgQWuCMiOiXoAw6n1hAW61KQ==",
+      "messageType": "text",
+      "text": "介绍一下公司，就和我在私聊里和你说的那样",
+      "createdAt": 1773738834512
+    },
+    {
+      "msgId": "msgR1c5KsrmpaUwFH7OjvhjzQ==",
+      "messageType": "text",
+      "text": "介绍一下自己和公司",
+      "createdAt": 1773739533924
+    }
+  ]
+}

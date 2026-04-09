@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "jobs": [
+    {
+      "id": "b607c587-3cba-4fb1-819a-1ef6b25ba60c",
+      "name": "每日安全审计",
+      "enabled": true,
+      "createdAtMs": 1774518600342,
+      "updatedAtMs": 1775697409433,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 3 * * *",
+        "tz": "Asia/Shanghai",
+        "staggerMs": 0
+      },
+      "sessionTarget": "isolated",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "请执行 openclaw security audit，获取完整结果，然后以简洁的中文格式（突出 CRITICAL 和 WARN）整理成报告，最后通过 Telegram 发送给用户（chatId: 6976850580）。",
+        "timeoutSeconds": 300
+      },
+      "delivery": {
+        "mode": "announce",
+        "channel": "feishu",
+        "to": "user:ou_c30a22a67cee6a708d539b78aec75480"
+      },
+      "state": {
+        "nextRunAtMs": 1775761200000,
+        "lastRunAtMs": 1775674800003,
+        "lastRunStatus": "ok",
+        "lastStatus": "ok",
+        "lastDurationMs": 44654,
+        "lastDeliveryStatus": "delivered",
+        "consecutiveErrors": 0,
+        "lastDelivered": true
+      },
+      "failureAlert": {
+        "after": 1,
+        "channel": "telegram",
+        "to": "6976850580"
+      }
+    },
+    {
+      "id": "5ea78efb-a053-4472-a109-1b444c4dfdc7",
+      "name": "每日会话归档",
+      "description": "每天凌晨2点自动归档前日对话到memory文件",
+      "enabled": true,
+      "createdAtMs": 1774927127316,
+      "updatedAtMs": 1775697409427,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 2 * * *",
+        "tz": "Asia/Shanghai"
+      },
+      "sessionTarget": "isolated",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "请执行以下命令进行每日会话归档：python3 /home/admin/.openclaw/workspace/scripts/daily-memory-archive.py。执行完成后，将输出中的关键信息追加写入 /home/admin/.openclaw/workspace/memory/YYYY-MM-DD.md（如果文件已存在则覆盖更新）。只执行归档操作，不要做其他事情。",
+        "timeoutSeconds": 120
+      },
+      "delivery": {
+        "mode": "announce",
+        "channel": "feishu",
+        "to": "user:ou_c30a22a67cee6a708d539b78aec75480"
+      },
+      "state": {
+        "nextRunAtMs": 1775757600000,
+        "lastRunAtMs": 1775671200002,
+        "lastRunStatus": "ok",
+        "lastStatus": "ok",
+        "lastDurationMs": 30018,
+        "lastDelivered": false,
+        "lastDeliveryStatus": "not-delivered",
+        "consecutiveErrors": 0
+      }
+    },
+    {
+      "id": "687ce5e1-fae4-4804-9f12-80c85ec016f1",
+      "agentId": "xiaozhi",
+      "sessionKey": "agent:xiaozhi:feishu:direct:ou_c30a22a67cee6a708d539b78aec75480",
+      "name": "珠三角BIM招投标每日监控",
+      "enabled": true,
+      "createdAtMs": 1775626249254,
+      "updatedAtMs": 1775730725053,
+      "schedule": {
+        "expr": "0 9 * * *",
+        "kind": "cron",
+        "tz": "Asia/Shanghai"
+      },
+      "sessionTarget": "isolated",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "请执行珠三角BIM招投标监控任务：\n\n## 任务目标\n每天自动爬取珠三角BIM招标信息，更新多维表格和参考库，生成日报\n\n## 执行步骤\n\n### 步骤1：快速搜索（web_search）\n```bash\nweb_search count=10 query=\"深圳 BIM 招标 2026 site:szggzy.com OR site:szygcgpt.com OR site:ygp.gdzwfw.gov.cn\"\n```\n\n### 步骤2：深度爬取（agent-browser）【主要方案】\n使用 Chrome 浏览器渲染JS：\n```bash\n# 深圳公共资源交易中心\nagent-browser open \"https://www.szggzy.com/globalSearch/index.html?wd=BIM\"\nagent-browser wait --load networkidle\nagent-browser find text \"一月内\" click\nagent-browser wait 3000\n# 逐个点击获取详情页\n```\n\n【备选方案2】如果 agent-browser 失败，使用 lightpanda：\n```bash\nagent-browser --engine lightpanda open \"URL\"\n```\n\n### 步骤3：数据筛选\n只保存**截止日期未到**的可投标项目（排除结果公示、候选人公示、采购失败）\n\n### 步骤4：写入多维表格\n- token: WMjJbCCH5aTVQ0siJ5wc2iW0nJg\n- 数据表ID: tblJLBcoC2VLilVr\n- 超链接格式：{\"link\": \"URL\", \"text\": \"招标链接\"}\n\n\n### 步骤5：更新参考库\n- 文档ID: CXDjdIupooUpx0xrgEvchbHLncg\n\n### 步骤6：生成日报（飞书云文档）\n\n### 步骤7：发送\n1. 先发送到**私聊**确认\n2. 用户确认后转发**群组**",
+        "timeoutSeconds": 1200
+      },
+      "delivery": {
+        "mode": "announce",
+        "channel": "feishu",
+        "to": "user:ou_c30a22a67cee6a708d539b78aec75480"
+      },
+      "state": {
+        "nextRunAtMs": 1775782800000,
+        "lastRunAtMs": 1775722013835,
+        "lastRunStatus": "error",
+        "lastStatus": "error",
+        "lastDurationMs": 348547,
+        "lastDeliveryStatus": "delivered",
+        "consecutiveErrors": 2,
+        "lastDelivered": true,
+        "lastError": "⚠️ ✉️ Message failed"
+      }
+    }
+  ]
+}

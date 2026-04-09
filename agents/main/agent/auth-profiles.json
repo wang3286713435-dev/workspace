@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "profiles": {
+    "volcengine:default": {
+      "type": "api_key",
+      "provider": "volcengine",
+      "key": "388f63cb-6aa0-426e-b0fb-03a41b22bb7c"
+    },
+    "minimax:cn": {
+      "type": "api_key",
+      "provider": "minimax",
+      "key": "sk-cp-5vceDmWuQVHF32LsiUEQ46wSBmxb-pg9OCYHiLFZdM8Y87zyElUv2UszLlsGWfHRAp71Edby0_Ez2UNVWTdRhmhrFIOZr3ky2Anzj1dnlbtRchMMFXbLYRg"
+    }
+  },
+  "lastGood": {
+    "minimax": "minimax:cn"
+  },
+  "usageStats": {
+    "volcengine:default": {
+      "errorCount": 0,
+      "lastUsed": 1775717560705,
+      "lastFailureAt": 1774354343335
+    },
+    "minimax:cn": {
+      "errorCount": 0,
+      "lastFailureAt": 1774930845817,
+      "lastUsed": 1775747326079
+    }
+  }
+}

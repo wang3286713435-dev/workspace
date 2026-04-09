@@ -1,0 +1,258 @@
+{
+  "version": 1,
+  "updatedAt": 1773906398866,
+  "records": [
+    {
+      "msgId": "msgSfz6NMqSqIQG18kKmKhSSg==",
+      "messageType": "text",
+      "text": "你叫小智，是广东省卓羽智能信息技术有限公司的AI助手，我后续将会把公司的ppt和各种介绍发给你有助于你更了解公司，希望你可以为我们公司贡献一份力",
+      "createdAt": 1773737290903
+    },
+    {
+      "msgId": "msg18f5c/U6QmbIsc7d3/bXpw==",
+      "messageType": "text",
+      "text": "你好？",
+      "createdAt": 1773737430441
+    },
+    {
+      "msgId": "msg0TEDo1CwRao2L/9YXaeOdg==",
+      "messageType": "file",
+      "text": "<media:file> (卓羽智能BIM+AIoT智慧运营平台.pptx)",
+      "createdAt": 1773737553127
+    },
+    {
+      "msgId": "msgUXKC6ZN78Vu8o1xSmKpMfw==",
+      "messageType": "text",
+      "text": "这个是我们公司的ppt，你可以看懂吗",
+      "createdAt": 1773737568100
+    },
+    {
+      "msgId": "msgUuzMuftxLgBxeNSlDP+QHw==",
+      "messageType": "file",
+      "text": "<media:file> (卓羽智能BIM+AIoT智慧运营平台.pptx)",
+      "createdAt": 1773737680915
+    },
+    {
+      "msgId": "msgSB6ABRBu7J1qmo47+PZB5w==",
+      "messageType": "text",
+      "text": "[引用文件]\n\n这个ppt你可以看到吗",
+      "createdAt": 1773737698219
+    },
+    {
+      "msgId": "msgnWYAVoNX1dlBOQjWieii1w==",
+      "messageType": "text",
+      "text": "可是你是连接的钉钉通道呀小智",
+      "createdAt": 1773737764195
+    },
+    {
+      "msgId": "msgPxhAqcJGM9WlyYAo8/p80A==",
+      "messageType": "file",
+      "text": "<media:file> (卓羽智能BIM+AIoT智慧运营平台(1).pptx)",
+      "createdAt": 1773737831593
+    },
+    {
+      "msgId": "msg1472iATHbH94OOV8s+jbTA==",
+      "messageType": "file",
+      "text": "<media:file> (卓羽智能BIM+AIoT智慧运营平台(2).pptx)",
+      "createdAt": 1773737895534
+    },
+    {
+      "msgId": "msgJ2bkLoY6TBQeITqld5xGlA==",
+      "messageType": "file",
+      "text": "<media:file> (卓羽智能BIM+AIoT智慧运营平台.pdf)",
+      "createdAt": 1773738024421
+    },
+    {
+      "msgId": "msgSHP1wO3JVo2P7aw6gQXoPg==",
+      "messageType": "text",
+      "text": "[引用文件]\n\n这个是pdf文件",
+      "createdAt": 1773738033165
+    },
+    {
+      "msgId": "msgHYBKflW/5SJmuGfCKLJqIQ==",
+      "messageType": "text",
+      "text": "卓羽智能 BIM+AIoT +数据驱动智慧运营平台\n引领智慧空间运营新未来\n企业定位\n聚焦物联网+数据驱动\n我们专注于打造以物联网和数据驱动为核心的智慧运营创新平台，通过实时数据采集与智能分析，赋\n能业务决策。\nBIM业务延续与深化\n在BIM技术服务的基础上，不断深化应用场景，挖掘数据价值，拓展其在全生命周期智慧运营中的核心价值。 打造BIM+AIoT+数据驱动智慧运营物管平台\n核心目标是构建一个融合BIM空间信息与AIoT实时感知技术的一体化平台，实现物业管理的智能化、精细化与\n高效化。\n-----------------\n市场洞察\n行业趋势\n存量时代下，智慧物业、智慧建筑、\n智慧园区成为刚需，BIM+AIoT技术\n融合成为行业主流，政策与市场双\n轮驱动数字化升级。 核心痛点\n传统物业数据孤岛、运维被动、成\n本高；建筑能耗高、管理粗放；资\n产运营无法量化、效率难以评估。 市场机会\n大湾区高端物业、酒店、商办改造\n需求旺盛，公司凭借BIM能力与\nAIoT落地经验，具备明显差异化优\n势。\n-------------------",
+      "createdAt": 1773738184756
+    },
+    {
+      "msgId": "msgKUqhscGmCNE2s/XlL3pJ0A==",
+      "messageType": "text",
+      "text": "业务方向\n存量业务\nBIM技术服务与深化应用\n弱电智能化系统新建项目与智慧化升级改造\n增量业务\nBIM+AIoT智慧运营物管平台整体交付\n设施管理、能效管理、用户满意度管理\n智慧社区、居家养老、酬金制转轨社区派工服务\n（保洁、维修、陪护）",
+      "createdAt": 1773738186115
+    },
+    {
+      "msgId": "msgwMsalFOzS/ErjEqM94hPCg==",
+      "messageType": "text",
+      "text": "营销策略\n产品策略\n主打BIM+AIoT一体化，\n推出智慧物业、智慧运营、\n智能建筑标准化产品及解\n决方案。 客户策略\n聚焦大湾区，深耕头部地\n产与物业集团，以标杆带\n动复制。 渠道策略\n联合集成商、总包方，参\n与集采与招标，拓展市场\n覆盖面。 推广策略\n样板工程+行业活动+数字\n化内容，强化专业形象与\n品牌影响力。 交付策略\n标准化货物快交付，平台\n灵活定制，老客户打包升\n级服务。",
+      "createdAt": 1773738216253
+    },
+    {
+      "msgId": "msg2m9PWBlr6tkphqWi7xvPEQ==",
+      "messageType": "text",
+      "text": "介绍一下公司",
+      "createdAt": 1773738369789
+    },
+    {
+      "msgId": "msgy8MgL+6LnXex3dd6U7DyEg==",
+      "messageType": "text",
+      "text": "为什么我在群里@你介绍公司好像和你现在介绍的不太一样",
+      "createdAt": 1773738534259
+    },
+    {
+      "msgId": "msgH/pAkqIozjpjZRMGdxI3Lg==",
+      "messageType": "text",
+      "text": "这个是你在群里对我公司的介绍",
+      "createdAt": 1773738682358
+    },
+    {
+      "msgId": "msgwCjy0FhzDSwSe28asUMTzw==",
+      "messageType": "interactiveCard",
+      "text": "[interactiveCard消息]",
+      "createdAt": 1773738682245
+    },
+    {
+      "msgId": "msgLtU53U297AYUGTewsV1ESA==",
+      "messageType": "text",
+      "text": "目前根据已有的信息，公司聚焦于智能信息技术领域，核心方向是探索和落地AI智能助手相关的应用，希望通过智能化技术为企业提供高效的解决方案。\n等您分享更多公司资料（比如PPT、业务介绍）后，我就能给您更准确详细的业务方向介绍了￼ ￼",
+      "createdAt": 1773738759276
+    },
+    {
+      "msgId": "msgiFbBiy79pBtmDep2vHIqjQ==",
+      "messageType": "text",
+      "text": "你好",
+      "createdAt": 1773849673291
+    },
+    {
+      "msgId": "msg4x3vZslTm9Y226Gl9TtPSA==",
+      "messageType": "text",
+      "text": "查看一下skill list",
+      "createdAt": 1773852518516
+    },
+    {
+      "msgId": "msg0UrYUdZzzwRFMkQgowWd6Q==",
+      "messageType": "text",
+      "text": "easy-openclaw你能看到这个skill吗",
+      "createdAt": 1773871125408
+    },
+    {
+      "msgId": "msgcUbRLCPlXtOz98BDrNOCZw==",
+      "messageType": "text",
+      "text": "easy-openclaw 就是 OpenClaw 的配置优化向导，是由\"人工大黑\"制作的，它会帮你一步步自动优化配置，从基础配置、渠道增强、推荐安装技能，到新增渠道接入，全程引导，特别适合新手。我现在想为你配置这个skill",
+      "createdAt": 1773871184330
+    },
+    {
+      "msgId": "msgW4BrY/4qjt26FXD5FaSYVw==",
+      "messageType": "text",
+      "text": "你的工作空间在什么位置",
+      "createdAt": 1773871390995
+    },
+    {
+      "msgId": "msg0D+aE6U5o9HEF0D3ET7NrQ==",
+      "messageType": "text",
+      "text": "请从https://github.com/daheiai/easy-openclaw安装并启用这个skills",
+      "createdAt": 1773871518773
+    },
+    {
+      "msgId": "msge0h26SFN3mLhLy9RyXbGCw==",
+      "messageType": "text",
+      "text": "跳过",
+      "createdAt": 1773871595612
+    },
+    {
+      "msgId": "msgg5QTaWWGqncix+tmpaN3PQ==",
+      "messageType": "text",
+      "text": "渠道 telegram； 1开，2记忆增强，3开，4开，5 维持现状",
+      "createdAt": 1773871719351
+    },
+    {
+      "msgId": "msgshKIbETkrfNFwjXEWMPOFA==",
+      "messageType": "text",
+      "text": "7关",
+      "createdAt": 1773871765349
+    },
+    {
+      "msgId": "msgj7MelujZkQVsM0hrVaurpw==",
+      "messageType": "text",
+      "text": "1，2，4，6",
+      "createdAt": 1773871808837
+    },
+    {
+      "msgId": "msgvPTfYjQCK/nUlPP4HsJN6A==",
+      "messageType": "text",
+      "text": "telegram",
+      "createdAt": 1773872018845
+    },
+    {
+      "msgId": "msgvPTfYjQCK/nUlPP4HsJN6A==",
+      "messageType": "text",
+      "text": "telegram",
+      "createdAt": 1773872018845
+    },
+    {
+      "msgId": "msgwksqc8rA//VJZrpR26C3dw==",
+      "messageType": "text",
+      "text": "12 开，新增 telegram",
+      "createdAt": 1773872087318
+    },
+    {
+      "msgId": "msg5HON9ehrG74npjIHn4+AXg==",
+      "messageType": "text",
+      "text": "8744064502:AAFE8ulvjqk5IJPbv1G1QglcHNwuQfLShLE",
+      "createdAt": 1773872115912
+    },
+    {
+      "msgId": "msgQUQbGaBR0XV69aXJ4lcppA==",
+      "messageType": "text",
+      "text": "你好",
+      "createdAt": 1773872837178
+    },
+    {
+      "msgId": "msgLjgdok1FUtFUqHuvfjfTFw==",
+      "messageType": "text",
+      "text": "我重新创建了一个telegrambot，以下是新bot的token：Done! Congratulations on your new bot. You will find it at t.me/Weishengsu_xiaozhi_bot. You can now add a description, about section and profile picture for your bot, see /help for a list of commands. By the way, when you've finished creating your cool bot, ping our Bot Support if you want a better username for it. Just make sure the bot is fully operational before you do this.\n\nUse this token to access the HTTP API:\n8640591292:AAG88BdtP-ATHbKtbUMp9sIE0JpawfyXPmI\nKeep your token secure and store it safely, it can be used by anyone to control your bot.\n\nFor a description of the Bot API, see this page: https://core.telegram.org/bots/api",
+      "createdAt": 1773872986956
+    },
+    {
+      "msgId": "msgSy3H1BWDjR8BPmEq4nY7lQ==",
+      "messageType": "text",
+      "text": "hi",
+      "createdAt": 1773872994863
+    },
+    {
+      "msgId": "msg4VNNgatXVUDYRnCbwrgP6g==",
+      "messageType": "text",
+      "text": "你好，这个是新的telegram token：8729455398:AAF28E-e_52PuBcaf6VSZkOjL5A6VOgJrxE",
+      "createdAt": 1773873893609
+    },
+    {
+      "msgId": "msgF+hYPRAiz154Zwql9mNrjQ==",
+      "messageType": "text",
+      "text": "介绍一下我们公司",
+      "createdAt": 1773900496176
+    },
+    {
+      "msgId": "msg7xuDNHzlfinb5NGrhM3uyQ==",
+      "messageType": "text",
+      "text": "我已经配对好了",
+      "createdAt": 1773900538475
+    },
+    {
+      "msgId": "msgSJUKQlUA7wrT5NsXxgJYBA==",
+      "messageType": "text",
+      "text": "确认",
+      "createdAt": 1773902628889
+    },
+    {
+      "msgId": "msgcLsiHu2tonWUtpt53Kg7Gw==",
+      "messageType": "text",
+      "text": "你好介绍一下自己",
+      "createdAt": 1773905892081
+    },
+    {
+      "msgId": "msgrmtk3ZJk14ehEEg1mf1egw==",
+      "messageType": "text",
+      "text": "查询一下你的skill库有没有findskill这个skill",
+      "createdAt": 1773906398634
+    }
+  ]
+}

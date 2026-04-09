@@ -1,0 +1,84 @@
+{
+  "1cf849c4f89027ab102e482ac23dcbcd4070b9f9d8ba260d395c3d6806f0fa53": {
+    "deviceId": "1cf849c4f89027ab102e482ac23dcbcd4070b9f9d8ba260d395c3d6806f0fa53",
+    "publicKey": "QhMMPKNSE2kkxCBLJFhiwkYdYMWZoBQt0_poIGPiWQM",
+    "platform": "linux",
+    "clientId": "gateway-client",
+    "clientMode": "backend",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.admin",
+      "operator.read",
+      "operator.write",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "approvedScopes": [
+      "operator.admin",
+      "operator.read",
+      "operator.write",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "tokens": {
+      "operator": {
+        "token": "9pvd7b_eEVI0FsqIJEy3g4cLh2xeT7JOYNBmFj1fAvA",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing",
+          "operator.read",
+          "operator.write"
+        ],
+        "createdAtMs": 1772681416524
+      }
+    },
+    "createdAtMs": 1772681416524,
+    "approvedAtMs": 1772681416524
+  },
+  "9b944393ac8ee2288f58eee3f0dbbcebf3ded205103d80c2be66b5670de5deb3": {
+    "deviceId": "9b944393ac8ee2288f58eee3f0dbbcebf3ded205103d80c2be66b5670de5deb3",
+    "publicKey": "zhwtG45eVyg87McGBKx2b2gZXAdjJAhgJb4QMBXE9wA",
+    "platform": "MacIntel",
+    "clientId": "openclaw-control-ui",
+    "clientMode": "webchat",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.admin",
+      "operator.read",
+      "operator.write",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "approvedScopes": [
+      "operator.admin",
+      "operator.read",
+      "operator.write",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "createdAtMs": 1774411416174,
+    "approvedAtMs": 1774411416174,
+    "remoteIp": "141.101.76.53",
+    "tokens": {
+      "operator": {
+        "token": "mT29wi3J_LJDb5gd9stuTNYrwD9-d79Lbe1aw-T-hrU",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing"
+        ],
+        "createdAtMs": 1774412158856,
+        "lastUsedAtMs": 1775716187106
+      }
+    }
+  }
+}

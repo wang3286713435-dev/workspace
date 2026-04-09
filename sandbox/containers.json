@@ -1,0 +1,20 @@
+{
+  "entries": [
+    {
+      "containerName": "openclaw-sbx-agent-xiaozhi-14f0e784",
+      "sessionKey": "agent:xiaozhi",
+      "createdAtMs": 1774405995176,
+      "lastUsedAtMs": 1774407934031,
+      "image": "openclaw-sandbox:bookworm-slim",
+      "configHash": "f9c280e5c1edddc7802f3260786563dda630a25ee377f242f6e4a2ffaef7488c"
+    },
+    {
+      "containerName": "openclaw-sbx-agent-main-f331f052",
+      "sessionKey": "agent:main",
+      "createdAtMs": 1774405942281,
+      "lastUsedAtMs": 1774411009746,
+      "image": "openclaw-sandbox:bookworm-slim",
+      "configHash": "e4798e4500da729fa34b530555caa324a1157bf17ad4e206e9b3a07c347798de"
+    }
+  ]
+}
